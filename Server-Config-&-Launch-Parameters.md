@@ -192,6 +192,11 @@ Set the port to use
 
 <br/>
 
+## -QueryPort=
+Set the port to use for Steam server queries
+
+<br/>
+
 ## -MULTIHOME=
 Sets the multi-home IP to use
 
