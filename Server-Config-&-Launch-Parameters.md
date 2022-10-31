@@ -52,7 +52,7 @@ Create and launch a prospect on start up
 
 <br/>
 
-## ShutdownIfNotJoinedFor **(seconds)**
+## ShutdownIfNotJoinedFor _(seconds)_
 When the server starts up, if no players join within this time, the server will shutdown and return to lobby. During this window the game will be paused.
 
 
@@ -72,7 +72,7 @@ Default value is 300 seconds (5 minutes).
 
 <br/>
 
-## ShutdownIfEmptyFor **(seconds)**
+## ShutdownIfEmptyFor _(seconds)_
 When the server becomes empty the server will shutdown and return to lobby after this time (in seconds). During this window the game will be paused.
 
 Values of < 0 will cause the server to run indefinitely.
@@ -171,15 +171,19 @@ E.g. -saveddirsuffix=player2   would use the folder Saved_player2/
 
 <br/>
 
-## -LOG=MyLogName.log
+## -LOG=
 Log path relative to the Saved/Logs/ folder
+
+e.g. -Log=../MyLog.log to move the log up to the Saved folder and call it MyLog
 
 <br/>
 
-## -ABSLOG=C:\MyLogName.log
+## -ABSLOG=
 Absolute log path
 
 May require elevated permissions depending on path
+
+e.g. -ABS=C:\MyLog.log
 
 <br/>
 
@@ -231,13 +235,13 @@ NOTE: While not in a prospect you don’t need to include the slash before the c
 
 **Dedicated Server Lobby Commands**
 
-## LoadProspect [ProspectName]
+## LoadProspect _[ProspectName]_
 Loads a prospect from the Offline/Prospects/ folder.
 (See Prospect Setup and Load section for more info)
 
 <br/>
 
-## CreateProspect [ProspectType] [Difficulty] [Hardcore] [SaveName]
+## CreateProspect _[ProspectType] [Difficulty] [Hardcore] [SaveName]_
 Starts a new prospect. 
 
 _ProspectType_- the internal name for the prospect to run. 
