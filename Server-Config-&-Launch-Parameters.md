@@ -96,7 +96,7 @@ These commands are (in the order that the server processes them on start up):
 <br/>
 
 ## LoadProspect
-Attempts to load a prospect by name from the Offline/Prospects/ folder.
+Attempts to load a prospect by name from the Saved/PlayerData/DedicatedServer/Prospects/ folder.
 
 <br/>
 
@@ -215,7 +215,7 @@ Automatically try to resume the last prospect on start up
 <br/>
 
 ## -LoadProspect=[ProspectName]
-Loads the prospect by name from Offline/Prospects/ on start up. 
+Loads the prospect by name from Saved/PlayerData/DedicatedServer/Prospects/ on start up. 
 
 (See Prospect Setup and Load section for more info)
 
@@ -246,7 +246,7 @@ NOTE: While not in a prospect you don’t need to include the slash before the c
 **Dedicated Server Lobby Commands**
 
 ## LoadProspect _[ProspectName]_
-Loads a prospect from the Offline/Prospects/ folder.
+Loads a prospect from the Saved/PlayerData/DedicatedServer/Prospects/ folder.
 (See Prospect Setup and Load section for more info)
 
 <br/>
