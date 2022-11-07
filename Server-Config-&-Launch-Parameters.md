@@ -9,8 +9,7 @@ This saved folder is by default found in %localappdata%\Icarus\ but can be chang
 ## SessionName
 Sets the session name in the server browser. 
 
-**NOTE**: Currently not shown in server browser due to abuse concerns
-
+**NOTE**: This setting currently does nothing, use the -SteamServerName commandline
 <br/>
 
 ## JoinPassword
@@ -156,7 +155,13 @@ Will create a prospect on the tutorial prospect on hard difficulty and save it a
 <br/>
 
 # Command Line Args
- 
+
+## -SteamServerName=
+Sets the session name in the server browser, limited to 64 characters
+
+eg. -SteamServerName="This is the name of my server"
+
+<br/>
 
 ## -UserDir=
 Allows changing the base directory that Saved/ and other files are created in.
