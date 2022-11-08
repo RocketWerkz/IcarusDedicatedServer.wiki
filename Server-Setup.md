@@ -5,7 +5,7 @@
 	B) Using [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) (See section below for guide) (server app id is 2089300)
 
 2. Set up port forwarding for the game port and query port.
- The default ports are 17777 and 27105 respectively, but can be changed in either the engine config or using the command line parameters -PORT= and -QueryPort= 
+ The default ports are 17777 and 27015 respectively, but can be changed in either the engine config or using the command line parameters -PORT= and -QueryPort= 
 
 3. Create a shortcut to IcarusServer.exe to allow for adding command line parameters.
 
