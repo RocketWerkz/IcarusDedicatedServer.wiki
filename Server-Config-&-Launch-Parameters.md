@@ -17,6 +17,11 @@ Password required to join the server. Leave empty to not use a password.
 
 <br/>
 
+## MaxPlayers
+Max Players that can be on the server at once. Minimum 1, Maximum 8
+
+<br/>
+
 ## AdminPassword
 Password required for using admin RCON commands.
 
