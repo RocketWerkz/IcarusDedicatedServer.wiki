@@ -88,6 +88,24 @@ Values of > 0 will wait that time in seconds.
 Default value is 300 seconds (5 minutes).
 
 <br/>
+
+## AllowNonAdminsToLaunchProspects **(true/false)**
+If true anyone who joins the lobby can create a new prospect or load an existing one.
+
+If false players will be required to login as admin in order to create or load a prospect.
+
+Default value is true (anyone can create/load a prospect).
+
+<br/>
+
+## AllowNonAdminsToDeleteProspects **(true/false)**
+If true anyone who joins the lobby can delete prospects from the server.
+
+If false players will be required to login as admin in order to delete a prospect.
+
+Default value is false (requires admin login).
+
+<br/>
 <br/>
 <br/>
 
