@@ -37,4 +37,9 @@ Kicks all players and returns the server to lobby.
 Sets the server to return to lobby as soon as the lobby becomes empty instead of using the configured _ShutdownIfEmptyFor_ value.
 
 <br/>
+
+## AdminSay _[Message]_\*\*
+Shows the Message to all players anonymously
+
+<br/>
 <br/>
