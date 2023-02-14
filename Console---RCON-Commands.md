@@ -38,7 +38,7 @@ Sets the server to return to lobby as soon as the lobby becomes empty instead of
 
 <br/>
 
-## AdminSay _[Message]_\*\*
+## AdminSay _[Message]_ \*\*
 Shows the Message to all players anonymously
 
 <br/>
