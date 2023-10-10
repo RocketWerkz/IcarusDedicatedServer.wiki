@@ -1,6 +1,4 @@
-#Updating Dedicated Server and Running your server
-
-#Update Server
+## Update Server
 
 1. Create text document on your desktop called Updateserver.bat with the below contents
 
@@ -22,7 +20,7 @@ quit
 
 4. Once its finished you can now open your dedicated server. 
 
-#Run Server
+## Run Server
 
 1. Create Bat file on your desktop called RunServer.bat with the below contents
 
