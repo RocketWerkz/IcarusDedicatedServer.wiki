@@ -7,11 +7,11 @@ The corrupt data will save into the prospect and become UNRECOVERABLE
 
 Locate your prospect file from your local session of play.
 
-%UserProfile%\AppData\Local\Icarus\Saved\PlayerData\ {yourSteamIDNumber} \Prospects\ {ProspectName.json}
+`%UserProfile%\AppData\Local\Icarus\Saved\PlayerData\ {yourSteamIDNumber} \Prospects\ {ProspectName.json}`
 
 # SETUP DESTINATION FOLDERS
 
-Browse Local Files from Steam again, go to folder: \steamapps\common\Icarus Dedicated Server\Icarus\Saved
+Browse Local Files from Steam again, go to folder: `\steamapps\common\Icarus Dedicated Server\Icarus\Saved`
 
 Create a new folder PlayerData
 
@@ -19,13 +19,13 @@ Now in PlayerData, create a new folder DedicatedServer
 
 Now in DedicatedServer, create a new folder Prospects 
 
-Resulting structure: \steamapps\common\Icarus Dedicated Server\Icarus\Saved\PlayerData\DedicatedServer\Prospects
+Resulting structure: `\steamapps\common\Icarus Dedicated Server\Icarus\Saved\PlayerData\DedicatedServer\Prospects`
 
 # COPY PROSPECT FILE
 
-Copy from:      %UserProfile%\AppData\Local\Icarus\Saved\PlayerData\ {yourSteamIDNumber}\Prospects\ {ProspectName.json}
+Copy from:      `%UserProfile%\AppData\Local\Icarus\Saved\PlayerData\ {yourSteamIDNumber}\Prospects\ {ProspectName.json}`
 
-Paste it in:    \steamapps\common\Icarus Dedicated Server\Icarus\Saved\PlayerData\DedicatedServer\Prospects\
+Paste it in:    `\steamapps\common\Icarus Dedicated Server\Icarus\Saved\PlayerData\DedicatedServer\Prospects\`
 
-Resulting in:   \steamapps\common\Icarus Dedicated Server\Icarus\Saved\PlayerData\DedicatedServer\Prospects\{YourUneditedProspect.json}
+Resulting in:   `\steamapps\common\Icarus Dedicated Server\Icarus\Saved\PlayerData\DedicatedServer\Prospects\{YourUneditedProspect.json}`
 
