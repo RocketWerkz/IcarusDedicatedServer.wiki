@@ -63,7 +63,7 @@ When the server starts up, if no players join within this time, the server will 
 Values of < 0 will cause the server to run indefinitely.
 
 
-A value of 0 will cause the server to shutdown immediately.
+A value of 0 will cause the server to shutdown as soon as possible.
 
 
 Values of > 0 will wait that time in seconds.
@@ -81,7 +81,7 @@ When the server becomes empty the server will shutdown and return to lobby after
 
 Values of < 0 will cause the server to run indefinitely.
 
-A value of 0 will cause the server to shutdown immediately.
+A value of 0 will cause the server to shutdown as soon as possible.
 
 Values of > 0 will wait that time in seconds.
 
